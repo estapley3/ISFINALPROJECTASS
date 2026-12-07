@@ -41,11 +41,11 @@ This project is a small creative portfolio, HTML resume, hand-coded visual story
 3. Under **Build and deployment**, choose **Deploy from a branch**, select the branch (usually `main`) and the `/ (root)` folder, then save.
 4. Wait for GitHub Pages to finish deploying. External Google Fonts, Bootstrap, Tableau, and YouTube content require an internet connection for their live content.
 
-Expected URLs, using `USERNAME` and `REPOSITORY` as placeholders:
+Expected URLs for this repository:
 
-- `https://USERNAME.github.io/REPOSITORY/`
-- `https://USERNAME.github.io/REPOSITORY/scratch.html`
-- `https://USERNAME.github.io/REPOSITORY/app.html`
+- `https://estapley3.github.io/ISFINALPROJECTASS/`
+- `https://estapley3.github.io/ISFINALPROJECTASS/scratch.html`
+- `https://estapley3.github.io/ISFINALPROJECTASS/app.html`
 
 ## Manual items before submission
 
@@ -55,4 +55,4 @@ Expected URLs, using `USERNAME` and `REPOSITORY` as placeholders:
 - The Tableau URL was opened and verified as an interactive public workbook during development. The YouTube ID was verified as a real video, but local `file://` previews can show YouTube Error 153 because they do not send a normal HTTP referrer; check the YouTube iframe from the final GitHub Pages URL.
 - Run the site from the final GitHub Pages URL once published and check both embeds on the submitted network.
 
-The site has not been published publicly from this workspace.
+The files are published in [the GitHub repository](https://github.com/estapley3/ISFINALPROJECTASS). GitHub Pages is configured from the `main` branch root; the first deployment may take a few minutes to finish.
