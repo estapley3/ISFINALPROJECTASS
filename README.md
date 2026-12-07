@@ -55,4 +55,4 @@ Expected URLs for this repository:
 - The Tableau URL was opened and verified as an interactive public workbook during development. The YouTube ID was verified as a real video, but local `file://` previews can show YouTube Error 153 because they do not send a normal HTTP referrer; check the YouTube iframe from the final GitHub Pages URL.
 - Run the site from the final GitHub Pages URL once published and check both embeds on the submitted network.
 
-The files are published in [the GitHub repository](https://github.com/estapley3/ISFINALPROJECTASS). GitHub Pages is configured from the `main` branch root; the first deployment may take a few minutes to finish.
+The files are published in [the GitHub repository](https://github.com/estapley3/ISFINALPROJECTASS). GitHub Pages is configured from the `main` branch root; the first deployment may take a few minutes to finish. If the Pages workflow remains queued, refresh the Actions page and retry the workflow after GitHub resolves the queue.
